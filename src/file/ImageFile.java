@@ -1,5 +1,11 @@
 package file;
 
+/**
+ * 3. Файловая система
+ * Реализации:
+ * ImageFile с полями width, height, bytesPerPixel.
+ */
+
 public class ImageFile extends File {
     private int width;
     private int height;

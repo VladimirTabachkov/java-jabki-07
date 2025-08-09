@@ -1,5 +1,11 @@
 package file;
 
+/**
+ * 3. Файловая система
+ * Реализации:
+ * TextFile с полем content (строка).
+ */
+
 public class TextFile extends File {
     private String content;
 
