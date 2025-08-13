@@ -7,12 +7,12 @@ package vehicle;
  */
 
 public class Bicycle extends Transport {
-    protected Bicycle(int speed) {
+    public Bicycle(int speed) {
         super(speed);
     }
 
     @Override
     public void move() {
-        System.out.printf("Велосипедист едет со скоростью %f км/ч\n", getSpeed());
+        System.out.printf("Велосипедист едет со скоростью %s км/ч\n", getSpeed());
     }
 }
